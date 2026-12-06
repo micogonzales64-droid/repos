@@ -23,3 +23,7 @@ C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-window
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.sourcelink.json
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_Per.E5D6637E.Up2Date
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.DashboardForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.Properties.Resources.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.BrowseMoviesForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.CreateAccountForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.EditProfileForm.resources

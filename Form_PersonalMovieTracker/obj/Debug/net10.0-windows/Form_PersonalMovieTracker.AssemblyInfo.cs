@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Form_PersonalMovieTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86d09c505293bcd09de13798c8cc9a5e7516341e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+77ae5177f0eeb2bfc1e1b4243b1b596d589c2d26")]
 [assembly: System.Reflection.AssemblyProductAttribute("Form_PersonalMovieTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Form_PersonalMovieTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

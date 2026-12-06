@@ -38,7 +38,7 @@ namespace Form_PersonalMovieTracker
 
                 MessageBox.Show("Login Successful! Welcome, " + username);
 
-                DashboardForm dashboard = new DashboardForm(loggedInAccount);
+                DashboardForm dashboard = new DashboardForm(accounts, loggedInAccount);
 
                 this.Hide();
                 dashboard.ShowDialog();

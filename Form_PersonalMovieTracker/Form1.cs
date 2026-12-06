@@ -35,5 +35,12 @@ namespace Form_PersonalMovieTracker
         {
 
         }
+
+        private void btnCreateAccount_Click(object sender, EventArgs e)
+        {
+            CreateAccountForm createAccountForm = new CreateAccountForm();
+
+            createAccountForm.ShowDialog();
+        }
     }
 }

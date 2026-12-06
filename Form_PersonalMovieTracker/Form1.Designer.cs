@@ -33,15 +33,17 @@
             btnLogin = new Button();
             btnCreateAccount = new Button();
             btnExit = new Button();
+            colorDialog1 = new ColorDialog();
             SuspendLayout();
             // 
             // lblWelcome
             // 
             lblWelcome.AutoSize = true;
-            lblWelcome.ForeColor = SystemColors.ActiveCaptionText;
-            lblWelcome.Location = new Point(297, 89);
+            lblWelcome.Font = new Font("Segoe UI", 9F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            lblWelcome.ForeColor = SystemColors.ButtonHighlight;
+            lblWelcome.Location = new Point(288, 89);
             lblWelcome.Name = "lblWelcome";
-            lblWelcome.Size = new Size(244, 20);
+            lblWelcome.Size = new Size(264, 20);
             lblWelcome.TabIndex = 1;
             lblWelcome.Text = "Welcome to Personal Movie Tracker";
             lblWelcome.Click += label1_Click;
@@ -75,6 +77,7 @@
             btnCreateAccount.TabIndex = 6;
             btnCreateAccount.Text = "Create Account";
             btnCreateAccount.UseVisualStyleBackColor = true;
+            btnCreateAccount.Click += btnCreateAccount_Click;
             // 
             // btnExit
             // 
@@ -90,7 +93,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.LavenderBlush;
+            BackColor = Color.MidnightBlue;
             BackgroundImageLayout = ImageLayout.Center;
             ClientSize = new Size(857, 450);
             Controls.Add(btnExit);
@@ -112,5 +115,6 @@
         private Button btnLogin;
         private Button btnCreateAccount;
         private Button btnExit;
+        private ColorDialog colorDialog1;
     }
 }
