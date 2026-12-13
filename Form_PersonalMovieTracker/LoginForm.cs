@@ -17,7 +17,7 @@ namespace Form_PersonalMovieTracker
             InitializeComponent();
 
             accounts = accountService.LoadAccounts();
-          
+
 
         }
         private void lblTitle_Click(object sender, EventArgs e)
@@ -53,6 +53,11 @@ namespace Form_PersonalMovieTracker
         private void LoginForm_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void btnBack_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

@@ -27,3 +27,16 @@ C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-window
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.BrowseMoviesForm.resources
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.CreateAccountForm.resources
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.EditProfileForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\AvengersDoomsday.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Batman.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\SpiderManBrandNewDay.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Xmen.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Avatar.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Insideout2.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\DeadpoolWolverine.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\DoctorStrange.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Inception.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\JohnWick.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\JurassicPark.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\TheDarkKnight.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Titanic.jpg

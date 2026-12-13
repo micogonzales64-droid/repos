@@ -42,5 +42,10 @@ namespace Form_PersonalMovieTracker
 
             createAccountForm.ShowDialog();
         }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

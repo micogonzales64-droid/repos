@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PersonalMovieTrackerBussinessLogic")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+86d09c505293bcd09de13798c8cc9a5e7516341e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4421f1dc6822dac2b10f24cdf47ac9d166bca38a")]
 [assembly: System.Reflection.AssemblyProductAttribute("PersonalMovieTrackerBussinessLogic")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PersonalMovieTrackerBussinessLogic")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
