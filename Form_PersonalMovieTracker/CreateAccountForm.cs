@@ -1,27 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
-using DataLogicLayer.Models;
-using PersonalMovieTracker.BusinessLogic;
+﻿
 using System;
-using System.Collections.Generic;
 using System.Windows.Forms;
+using Form_PersonalMovieTracker.API;
+using System.Drawing.Drawing2D;
+using System.IO;
+
 
 namespace Form_PersonalMovieTracker
 {
     public partial class CreateAccountForm : Form
     {
-        private AccountService accountService = new AccountService();
-        private List<Account> accounts;
+        private MovieApiService movieApiService = new MovieApiService();
+
         public CreateAccountForm()
         {
             InitializeComponent();
-
-            accounts = accountService.LoadAccounts();
 
             txtPassword.PasswordChar = '*';
             txtConfirmPassword.PasswordChar = '*';
@@ -46,7 +39,7 @@ namespace Form_PersonalMovieTracker
             }
         }
 
-        private void btnCreateAccount_Click(object sender, EventArgs e)
+        private async void btnCreateAccount_Click(object sender, EventArgs e)
         {
             string username = txtUsername.Text.Trim();
             string password = txtPassword.Text;
@@ -64,19 +57,39 @@ namespace Form_PersonalMovieTracker
                 return;
             }
 
-            bool created = accountService.CreateAccount(accounts, username, password);
-
-            if (created)
+            try
             {
-                accountService.SaveAccounts(accounts);
+                await movieApiService.Register(username, password);
 
-                MessageBox.Show("Account created successfully!");
+                MessageBox.Show(
+                    "Account created successfully!",
+                    "Success",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information
+                );
 
                 this.Close();
             }
-            else
+            catch (Exception ex)
             {
-                MessageBox.Show("Username already exists. Please choose another.");
+                if (ex.Message.Contains("Username already exists"))
+                {
+                    MessageBox.Show(
+                        "Username already exists. Please choose another.",
+                        "Registration Failed",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Warning
+                    );
+                }
+                else
+                {
+                    MessageBox.Show(
+                        "Unable to create account: " + ex.Message,
+                        "Registration Failed",
+                        MessageBoxButtons.OK,
+                        MessageBoxIcon.Error
+                    );
+                }
             }
         }
 
@@ -84,5 +97,43 @@ namespace Form_PersonalMovieTracker
         {
             this.Close();
         }
+
+    
+     private void MakeRoundedPanel(Panel panel, int radius)
+        {
+            GraphicsPath path = new GraphicsPath();
+
+            path.AddArc(0, 0, radius, radius, 180, 90);
+            path.AddArc(
+                panel.Width - radius,
+                0,
+                radius,
+                radius,
+                270,
+                90
+            );
+            path.AddArc(
+                panel.Width - radius,
+                panel.Height - radius,
+                radius,
+                radius,
+                0,
+                90
+            );
+            path.AddArc(
+                0,
+                panel.Height - radius,
+                radius,
+                radius,
+                90,
+                90
+            );
+
+            path.CloseFigure();
+
+            panel.Region = new Region(path);
+        }
     }
 }
+
+

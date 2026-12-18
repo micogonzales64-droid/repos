@@ -19,5 +19,14 @@
     <Compile Update="LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="MovieDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MovieStatistics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="MyMovieCollectionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

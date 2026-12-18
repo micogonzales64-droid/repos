@@ -40,3 +40,52 @@ C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-window
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\JurassicPark.jpg
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\TheDarkKnight.jpg
 C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\MoviePosters\Titanic.jpg
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Movie Icons\xmas_elf.png
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Movie Icons\xmas_reindeer.png
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Movie Icons\xmas_santa.png
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Movie Icons\xmas_snowman.png
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.MovieDetailsForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.Extensions.Abstractions.resources.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\bin\Debug\net10.0-windows\Newtonsoft.Json.dll
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.MyMovieCollectionForm.resources
+C:\Users\tristan\source\repos\Form_PersonalMovieTracker\obj\Debug\net10.0-windows\Form_PersonalMovieTracker.MovieStatisticsForm.resources

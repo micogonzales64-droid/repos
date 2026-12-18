@@ -1,0 +1,6 @@
+@TrisynemaAPI_HostAddress = http://localhost:5234
+
+GET {{TrisynemaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

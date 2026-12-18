@@ -1,24 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Text;
-using System.Windows.Forms;
+﻿
 using System;
 using System.Collections.Generic;
+using System.Drawing;
+using System.IO;
 using System.Windows.Forms;
 using DataLogicLayer.Models;
-using PersonalMovieTracker.BusinessLogic;
+using Form_PersonalMovieTracker.API;
 
 namespace Form_PersonalMovieTracker
 {
     public partial class EditProfileForm : Form
     {
-
         private Account loggedInAccount;
         private List<Account> accounts;
-        private AccountService accountService = new AccountService();
+        private MovieApiService movieApiService = new MovieApiService();
+
         public EditProfileForm(List<Account> accounts, Account account)
         {
             InitializeComponent();
@@ -31,16 +27,79 @@ namespace Form_PersonalMovieTracker
             txtCurrentPassword.PasswordChar = '*';
             txtNewPassword.PasswordChar = '*';
             txtConfirmPassword.PasswordChar = '*';
+
+            string folderPath = Path.Combine(
+                Application.StartupPath, "Movie Icons");
+
+            picAvatar1.Image = Image.FromFile(
+                Path.Combine(folderPath, "xmas_elf.png"));
+
+            picAvatar2.Image = Image.FromFile(
+                Path.Combine(folderPath, "xmas_reindeer.png"));
+
+            picAvatar3.Image = Image.FromFile(
+                Path.Combine(folderPath, "xmas_santa.png"));
+
+            picAvatar4.Image = Image.FromFile(
+                Path.Combine(folderPath, "xmas_snowman.png"));
+
+            string avatarPath = Path.Combine(
+                folderPath, loggedInAccount.ProfileAvatar);
+
+            picCurrentAvatar.Image = Image.FromFile(avatarPath);
+
+            picAvatar1.Click += picAvatar1_Click;
+            picAvatar2.Click += picAvatar2_Click;
+            picAvatar3.Click += picAvatar3_Click;
+            picAvatar4.Click += picAvatar4_Click;
+        }
+
+        private void picAvatar1_Click(object sender, EventArgs e)
+        {
+            SelectAvatar("xmas_elf.png");
+        }
+
+        private void picAvatar2_Click(object sender, EventArgs e)
+        {
+            SelectAvatar("xmas_reindeer.png");
+        }
+
+        private void picAvatar3_Click(object sender, EventArgs e)
+        {
+            SelectAvatar("xmas_santa.png");
+        }
+
+        private void picAvatar4_Click(object sender, EventArgs e)
+        {
+            SelectAvatar("xmas_snowman.png");
+        }
+
+        private void SelectAvatar(string avatarFile)
+        {
+            string folderPath = Path.Combine(
+                Application.StartupPath, "Movie Icons");
+
+            loggedInAccount.ProfileAvatar = avatarFile;
+
+            string avatarPath = Path.Combine(folderPath, avatarFile);
+
+            if (picCurrentAvatar.Image != null)
+            {
+                picCurrentAvatar.Image.Dispose();
+            }
+
+            using (Image originalImage = Image.FromFile(avatarPath))
+            {
+                picCurrentAvatar.Image = new Bitmap(originalImage);
+            }
         }
 
         private void label2_Click(object sender, EventArgs e)
         {
-
         }
 
         private void EditProfileForm_Load(object sender, EventArgs e)
         {
-
         }
 
         private void chkShowPassword_CheckedChanged(object sender, EventArgs e)
@@ -59,56 +118,74 @@ namespace Form_PersonalMovieTracker
             }
         }
 
-        private void btnSaveChanges_Click(object sender, EventArgs e)
+        private async void btnSaveChanges_Click(object sender, EventArgs e)
         {
             string newUsername = txtUsername.Text.Trim();
             string currentPassword = txtCurrentPassword.Text;
             string newPassword = txtNewPassword.Text;
             string confirmPassword = txtConfirmPassword.Text;
 
-            if (newUsername == "" || currentPassword == "")
+            if (newUsername == "")
             {
-                MessageBox.Show("Please fill in your username and current password.");
+                MessageBox.Show("Please enter your username.");
                 return;
             }
 
-            if (currentPassword != loggedInAccount.Password)
+            if (newPassword != "" || confirmPassword != "")
             {
-                MessageBox.Show("Current password is incorrect.");
-                return;
-            }
-
-            foreach (Account account in accounts)
-            {
-                if (account != loggedInAccount &&
-                    account.Username.Equals(newUsername, StringComparison.OrdinalIgnoreCase))
+                if (currentPassword == "")
                 {
-                    MessageBox.Show("Username already exists.");
+                    MessageBox.Show(
+                        "Please enter your current password to change it.");
+                    return;
+                }
+
+                if (newPassword == "" || confirmPassword == "")
+                {
+                    MessageBox.Show(
+                        "Please enter and confirm your new password.");
+                    return;
+                }
+
+                if (newPassword != confirmPassword)
+                {
+                    MessageBox.Show("New passwords do not match.");
                     return;
                 }
             }
 
-            if (newPassword == "" || confirmPassword == "")
+            try
             {
-                MessageBox.Show("Please enter and confirm your new password.");
-                return;
-            }
+                await movieApiService.UpdateProfile(
+                    loggedInAccount.AccountID,
+                    newUsername,
+                    currentPassword,
+                    newPassword,
+                    loggedInAccount.ProfileAvatar
+                );
 
-            if (newPassword != confirmPassword)
+                loggedInAccount.Username = newUsername;
+
+                if (newPassword != "")
+                {
+                    loggedInAccount.Password = newPassword;
+                }
+
+                MessageBox.Show("Profile updated successfully!");
+
+                this.Close();
+            }
+            catch (Exception ex)
             {
-                MessageBox.Show("New passwords do not match.");
-                return;
+                MessageBox.Show(
+                    ex.Message.Contains("Username already exists")
+                        ? "Username already exists."
+                        : ex.Message,
+                    "Update Failed",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
             }
-
-            loggedInAccount.Password = newPassword;
-
-            loggedInAccount.Username = newUsername;
-
-            accountService.SaveAccounts(accounts);
-
-            MessageBox.Show("Profile updated successfully!");
-
-            this.Close();
         }
 
         private void btnBack_Click(object sender, EventArgs e)
@@ -116,7 +193,7 @@ namespace Form_PersonalMovieTracker
             this.Close();
         }
 
-        private void btnDeleteAccount_Click(object sender, EventArgs e)
+        private async void btnDeleteAccount_Click(object sender, EventArgs e)
         {
             DialogResult result = MessageBox.Show(
                 "Are you sure you want to delete your account? This action cannot be undone.",
@@ -132,21 +209,40 @@ namespace Form_PersonalMovieTracker
 
             string currentPassword = txtCurrentPassword.Text;
 
-            if (currentPassword != loggedInAccount.Password)
+            if (currentPassword == "")
             {
-                MessageBox.Show("Incorrect current password.");
+                MessageBox.Show("Please enter your current password.");
                 return;
             }
 
-            accounts.Remove(loggedInAccount);
+            try
+            {
+                await movieApiService.DeleteAccount(
+                    loggedInAccount.AccountID,
+                    currentPassword
+                );
 
-            accountService.SaveAccounts(accounts);
+                accounts.Remove(loggedInAccount);
 
-            MessageBox.Show("Your account has been deleted.");
+                // Clear JWT token after account deletion
+                movieApiService.ClearToken();
 
-            this.DialogResult = DialogResult.Abort;
-            this.Close();
+                MessageBox.Show("Your account has been deleted.");
+
+                this.DialogResult = DialogResult.Abort;
+                this.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(
+                    ex.Message.Contains("Incorrect account ID or password")
+                        ? "Incorrect current password."
+                        : ex.Message,
+                    "Delete Failed",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+            }
         }
     }
 }
-

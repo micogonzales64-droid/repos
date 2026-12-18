@@ -9,6 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Movie Icons\xmas_elf.png" />
+    <None Remove="Movie Icons\xmas_reindeer.png" />
+    <None Remove="Movie Icons\xmas_santa.png" />
+    <None Remove="Movie Icons\xmas_snowman.png" />
     <None Remove="MoviePosters\Avatar.jpg" />
     <None Remove="MoviePosters\AvengersDoomsday.jpg" />
     <None Remove="MoviePosters\Batman.jpg" />
@@ -26,6 +30,18 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Content Include="Movie Icons\xmas_elf.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Movie Icons\xmas_reindeer.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Movie Icons\xmas_santa.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Movie Icons\xmas_snowman.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
     <Content Include="MoviePosters\Avatar.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
@@ -68,6 +84,10 @@
     <Content Include="MoviePosters\Xmen.jpg">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
   </ItemGroup>
 
   <ItemGroup>

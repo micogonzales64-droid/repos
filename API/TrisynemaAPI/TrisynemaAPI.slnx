@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../../Form_PersonalMovieTracker/Form_PersonalMovieTracker.csproj" />
+  <Project Path="../../PersonalMovieTrackerBussinessLogic/PersonalMovieTrackerBussinessLogic.csproj" />
+  <Project Path="TrisynemaAPI.csproj" />
+</Solution>

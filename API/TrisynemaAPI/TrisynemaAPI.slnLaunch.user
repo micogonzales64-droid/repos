@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "TrisynemaAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

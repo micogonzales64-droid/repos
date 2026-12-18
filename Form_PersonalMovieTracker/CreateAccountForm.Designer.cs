@@ -39,12 +39,13 @@
             txtPassword = new TextBox();
             txtConfirmPassword = new TextBox();
             chkShowPassword = new CheckBox();
+            panel = new FlowLayoutPanel();
             SuspendLayout();
             // 
             // lblTitle
             // 
             lblTitle.AutoSize = true;
-            lblTitle.BackColor = Color.Transparent;
+            lblTitle.BackColor = Color.FromArgb(20, 20, 20);
             lblTitle.Font = new Font("Arial Rounded MT Bold", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblTitle.Location = new Point(317, 28);
             lblTitle.Name = "lblTitle";
@@ -82,7 +83,7 @@
             // lblPassword
             // 
             lblPassword.AutoSize = true;
-            lblPassword.BackColor = Color.Black;
+            lblPassword.BackColor = Color.FromArgb(20, 20, 20);
             lblPassword.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblPassword.ForeColor = Color.White;
             lblPassword.Location = new Point(190, 146);
@@ -94,7 +95,7 @@
             // lblUsername
             // 
             lblUsername.AutoSize = true;
-            lblUsername.BackColor = Color.Black;
+            lblUsername.BackColor = Color.FromArgb(20, 20, 20);
             lblUsername.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblUsername.ForeColor = Color.White;
             lblUsername.Location = new Point(186, 75);
@@ -106,7 +107,7 @@
             // lblConfirmPassword
             // 
             lblConfirmPassword.AutoSize = true;
-            lblConfirmPassword.BackColor = Color.Black;
+            lblConfirmPassword.BackColor = Color.FromArgb(20, 20, 20);
             lblConfirmPassword.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
             lblConfirmPassword.ForeColor = Color.White;
             lblConfirmPassword.Location = new Point(133, 220);
@@ -118,39 +119,42 @@
             // txtUsername
             // 
             txtUsername.BackColor = Color.FromArgb(30, 30, 30);
+            txtUsername.BorderStyle = BorderStyle.None;
             txtUsername.ForeColor = Color.White;
             txtUsername.Location = new Point(291, 72);
             txtUsername.Name = "txtUsername";
-            txtUsername.Size = new Size(257, 27);
+            txtUsername.Size = new Size(257, 20);
             txtUsername.TabIndex = 2;
             txtUsername.Text = "White";
             // 
             // txtPassword
             // 
             txtPassword.BackColor = Color.FromArgb(30, 30, 30);
+            txtPassword.BorderStyle = BorderStyle.None;
             txtPassword.ForeColor = Color.White;
             txtPassword.Location = new Point(291, 213);
             txtPassword.Name = "txtPassword";
             txtPassword.PasswordChar = '*';
-            txtPassword.Size = new Size(257, 27);
+            txtPassword.Size = new Size(257, 20);
             txtPassword.TabIndex = 3;
             txtPassword.Text = "White";
             // 
             // txtConfirmPassword
             // 
             txtConfirmPassword.BackColor = Color.FromArgb(30, 30, 30);
+            txtConfirmPassword.BorderStyle = BorderStyle.None;
             txtConfirmPassword.ForeColor = Color.White;
             txtConfirmPassword.Location = new Point(291, 139);
             txtConfirmPassword.Name = "txtConfirmPassword";
             txtConfirmPassword.PasswordChar = '*';
-            txtConfirmPassword.Size = new Size(257, 27);
+            txtConfirmPassword.Size = new Size(257, 20);
             txtConfirmPassword.TabIndex = 6;
             txtConfirmPassword.Text = "White";
             // 
             // chkShowPassword
             // 
             chkShowPassword.AutoSize = true;
-            chkShowPassword.BackColor = Color.Transparent;
+            chkShowPassword.BackColor = Color.FromArgb(20, 20, 20);
             chkShowPassword.Location = new Point(416, 259);
             chkShowPassword.Name = "chkShowPassword";
             chkShowPassword.Size = new Size(132, 24);
@@ -158,6 +162,13 @@
             chkShowPassword.Text = "Show Password";
             chkShowPassword.UseVisualStyleBackColor = false;
             chkShowPassword.CheckedChanged += chkShowPassword_CheckedChanged;
+            // 
+            // panel
+            // 
+            panel.Location = new Point(79, 12);
+            panel.Name = "panel";
+            panel.Size = new Size(660, 390);
+            panel.TabIndex = 10;
             // 
             // CreateAccountForm
             // 
@@ -177,6 +188,7 @@
             Controls.Add(txtUsername);
             Controls.Add(lblUsername);
             Controls.Add(lblTitle);
+            Controls.Add(panel);
             ForeColor = SystemColors.ButtonHighlight;
             Name = "CreateAccountForm";
             Text = "CreateAccountForm";
@@ -197,5 +209,6 @@
         private TextBox txtPassword;
         private TextBox txtConfirmPassword;
         private CheckBox chkShowPassword;
+        private FlowLayoutPanel panel;
     }
 }

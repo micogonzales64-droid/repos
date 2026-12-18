@@ -1,0 +1,724 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\mymoviecollectionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\mymoviecollectionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\mymoviecollectionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\moviedetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\dashboardform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\moviestatistics.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\moviestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\moviestatistics.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\dashboardform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\moviedetailsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\form_personalmovietracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\usermovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\usermovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\usermoviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\usermoviescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\models\\usermovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\purchasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\api\\movieapiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\browsemovies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\createaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7174C357-0EE8-D24A-9D98-EE0D60002EC1}|..\\..\\PersonalMovieTrackerBussinessLogic\\PersonalMovieTrackerBussinessLogic.csproj|c:\\users\\tristan\\source\\repos\\personalmovietrackerbussinesslogic\\personalmovietrackerbussinesslogic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\createaccountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\browsemovies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\editprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\editprofileform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\deleteaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\deleteaccountrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\profileupdatedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\profileupdatedrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\models\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\registerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\trisynemaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:trisynemaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\purchaserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:purchaserequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8330E06E-9A94-8C0A-3BAA-6C9DCF27F4EB}|..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj|c:\\users\\tristan\\source\\repos\\form_personalmovietracker\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:data\\dataconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|c:\\users\\tristan\\source\\repos\\api\\trisynemaapi\\controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CA5652C-793B-0421-D48B-EF3C74C18CFE}|TrisynemaAPI.csproj|solutionrelative:controllers\\testcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyMovieCollectionForm.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "ViewState": "AgIAAO8CAAAAAAAAAAAkwPkCAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:48:42.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyMovieCollectionForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.Designer.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.Designer.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.Designer.cs",
+              "ViewState": "AgIAAP0AAAAAAAAAAAAkwAABAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:17:19.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyMovieCollectionForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MyMovieCollectionForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:44:46.539Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DashboardForm.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "ViewState": "AgIAAM0BAAAAAAAAAAAkwNQBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T16:50:07.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MovieDetailsForm.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAkwKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:11:16.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.Designer.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.Designer.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.Designer.cs",
+              "ViewState": "AgIAABIBAAAAAAAAAAA5wBoBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:51:56.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovieStatistics.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.Designer.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.Designer.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.Designer.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.Designer.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAgwKMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:35:53.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MovieStatistics.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "ViewState": "AgIAAJwBAAAAAAAAAAAgwK8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:29:59.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MovieStatistics.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieStatistics.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MovieStatistics.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T18:25:16.031Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DashboardForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\DashboardForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\DashboardForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:49:48.525Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MovieDetailsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\MovieDetailsForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\MovieDetailsForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\MovieDetailsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:11:12.556Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form_PersonalMovieTracker.csproj",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\Form_PersonalMovieTracker.csproj",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAswGMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-16T17:59:29.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserMovie.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\UserMovie.cs",
+              "RelativeDocumentMoniker": "Models\\UserMovie.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\UserMovie.cs",
+              "RelativeToolTip": "Models\\UserMovie.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAYwBQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:31:39.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserMoviesController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\UserMoviesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserMoviesController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\UserMoviesController.cs",
+              "RelativeToolTip": "Controllers\\UserMoviesController.cs",
+              "ViewState": "AgIAAGUBAAAAAAAAAAAkwHgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:32:28.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserMovie.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\UserMovie.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\Models\\UserMovie.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\UserMovie.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\Models\\UserMovie.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T16:43:24.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PurchaseController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\PurchaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PurchaseController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\PurchaseController.cs",
+              "RelativeToolTip": "Controllers\\PurchaseController.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAkwOUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:23:05.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovieApiService.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\API\\MovieApiService.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\API\\MovieApiService.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\API\\MovieApiService.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\API\\MovieApiService.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAA5wDoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:56:29.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BrowseMovies.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\BrowseMovies.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\BrowseMovies.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:38:58.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CreateAccountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\CreateAccountForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\CreateAccountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:34:31.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAkwH8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:29:15.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "PersonalMovieTrackerBussinessLogic.csproj",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\PersonalMovieTrackerBussinessLogic\\PersonalMovieTrackerBussinessLogic.csproj",
+              "RelativeDocumentMoniker": "..\\..\\PersonalMovieTrackerBussinessLogic\\PersonalMovieTrackerBussinessLogic.csproj",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\PersonalMovieTrackerBussinessLogic\\PersonalMovieTrackerBussinessLogic.csproj",
+              "RelativeToolTip": "..\\..\\PersonalMovieTrackerBussinessLogic\\PersonalMovieTrackerBussinessLogic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-18T17:29:18.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BrowseMovies.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\BrowseMovies.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAAACABAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:05:30.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateAccountForm.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\CreateAccountForm.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:58:00.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Services\\JwtService.cs",
+              "RelativeToolTip": "Services\\JwtService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:33:53.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAAAPQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:42:31.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAABkBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:01:18.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EditProfileForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\EditProfileForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\EditProfileForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:39:07.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\Models\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:44:40.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EditProfileForm.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\EditProfileForm.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAAAN4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:00:00.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DeleteAccountRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\DeleteAccountRequest.cs",
+              "RelativeDocumentMoniker": "Models\\DeleteAccountRequest.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\DeleteAccountRequest.cs",
+              "RelativeToolTip": "Models\\DeleteAccountRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:02:30.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Models\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\LoginResponse.cs",
+              "RelativeToolTip": "Models\\LoginResponse.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:41:46.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "Models\\LoginRequest.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\LoginRequest.cs",
+              "RelativeToolTip": "Models\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:41:02.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Controllers\\MovieController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswCkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:40:46.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-17T18:32:30.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "Services\\PasswordService.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Services\\PasswordService.cs",
+              "RelativeToolTip": "Services\\PasswordService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:19:42.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TrisynemaAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\TrisynemaAPI.csproj",
+              "RelativeDocumentMoniker": "TrisynemaAPI.csproj",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\TrisynemaAPI.csproj",
+              "RelativeToolTip": "TrisynemaAPI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-17T17:19:08.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ProfileUpdatedRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\ProfileUpdatedRequest.cs",
+              "RelativeDocumentMoniker": "Models\\ProfileUpdatedRequest.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\ProfileUpdatedRequest.cs",
+              "RelativeToolTip": "Models\\ProfileUpdatedRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T18:00:41.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\RegisterResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\Models\\RegisterResponse.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\RegisterResponse.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\Models\\RegisterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:57:25.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RegisterResponse.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\RegisterResponse.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterResponse.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\RegisterResponse.cs",
+              "RelativeToolTip": "Models\\RegisterResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:49:24.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Models\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\RegisterRequest.cs",
+              "RelativeToolTip": "Models\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:48:54.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PurchaseRequest.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\PurchaseRequest.cs",
+              "RelativeDocumentMoniker": "PurchaseRequest.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\PurchaseRequest.cs",
+              "RelativeToolTip": "PurchaseRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T17:19:30.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Models\\Movie.cs",
+              "RelativeToolTip": "Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:40:03.575Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "..\\..\\Form_PersonalMovieTracker\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\Form_PersonalMovieTracker\\Models\\Movie.cs",
+              "RelativeToolTip": "..\\..\\Form_PersonalMovieTracker\\Models\\Movie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:59:48.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "DataConnection.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Data\\DataConnection.cs",
+              "RelativeDocumentMoniker": "Data\\DataConnection.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Data\\DataConnection.cs",
+              "RelativeToolTip": "Data\\DataConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:38:09.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "TestController.cs",
+              "DocumentMoniker": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\TestController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TestController.cs",
+              "ToolTip": "C:\\Users\\tristan\\source\\repos\\API\\TrisynemaAPI\\Controllers\\TestController.cs",
+              "RelativeToolTip": "Controllers\\TestController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:33:14.042Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
